@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components\\\\Hero3D.tsx -> @react-three/fiber\":{\"id\":\"components\\\\Hero3D.tsx -> @react-three/fiber\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_react-three_fiber_dist_react-three-fiber_esm_js.js\"]}}"
